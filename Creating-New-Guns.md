@@ -9,7 +9,7 @@ _WARNING: This tutorial assumes you've at least familiarized yourself with the b
 
 ### The Tool
 - Clone an existing SPEARHEAD tool, preferably one that's similar to the gun you're creating, and rename it to the same name as your gun model.
-- Open the WeaponStats module, and configure the settings to your liking.
+- Open the WeaponStats module, and configure the settings to your liking. For more information about each setting, visit the [Tool Settings](https://github.com/Nyemse/SPEARHEAD/wiki/Tool-Settings) page.
 - Place the tool in StarterPack if you'd like to spawn with it. The tool can also be used with any kind of locker or loadout system that uses Roblox tools.
 
 ### The Grip
