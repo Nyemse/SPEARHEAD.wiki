@@ -6,6 +6,12 @@ _WARNING: This tutorial assumes you've at least familiarized yourself with the b
 - Start with placing a gun model in Workspace on some kind of flat surface, this will make it easier to set up the model.
 - Grab one of the default gun models from SPEARHEAD, they're located in ReplicatedStorage > SPH_Assets > WeaponModels. You can use this model as a reference for what each part should look like and where it should be located.
 - Make sure all parts inside your gun model are anchored.
+
+### The Tool
+- Clone an existing SPEARHEAD tool, preferably one that's similar to the gun you're creating, and rename it to the same name as your gun model.
+- Open the WeaponStats module, and configure the settings to your liking.
+- Place the tool in StarterPack if you'd like to spawn with it. The tool can also be used with any kind of locker or loadout system that uses Roblox tools.
+
 ### The Grip
 - Add a new part named "Grip" to the gun model, and preferably make it small and transparent. This part is typically placed close to the gun's trigger, but can be adjusted later if it doesn't look right in your character's hands. Make sure this part is facing the same direction as the gun.
 
@@ -41,4 +47,5 @@ _WARNING: This tutorial assumes you've at least familiarized yourself with the b
 
 ### Finishing up
 - Once you've finished setting up the model, place it in ReplicatedStorage > SPH_Assets > WeaponModels.
-- Place the tool in StarterPack if you'd like to spawn with it. The tool can also be used with any kind of locker or loadout system that uses Roblox tools.
+
+And now you're done! You should have a functional gun. If there are problems with it, visit the Troubleshooting page.
