@@ -5,4 +5,5 @@ _WARNING: This tutorial assumes you've at least familiarized yourself with the b
 ## How to setup a new gun
 - Start with placing a gun model in Workspace on some kind of flat surface, this will make it easier to set up the model.
 - Grab one of the default gun models from SPEARHEAD, they're located in ReplicatedStorage > SPH_Assets > WeaponModels. You can use this model as a reference for what each part should look like and where it should be located.
-- Add a new part named "Grip" to the gun model, and preferably make it small and transparent. 
+- Add a new part named "Grip" to the gun model, and preferably make it small and transparent. This part is typically placed close to the gun's trigger, but can be adjusted later if it doesn't look right in your character's hands.
+![GripPic1](https://github.com/Nyemse/SPEARHEAD/assets/90153886/5a0b29da-5685-43e4-86d0-23f92827f6d8)
