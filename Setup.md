@@ -13,7 +13,7 @@ SPEARHEAD is a mostly keyframe-dependent system. Since Roblox doesn't support sh
 - Click on the rig you'd like to reupload animations from.
 - In the top left of the animation editor, you'll see the name of the current animation and three dots to the right of it. Click on the three dots, hover over "Load", and pick the animation you'd like to upload.
 - After the animation has loaded, click the dots again and click on "Publish to Roblox".
-- Upload it as a new asset (If you want to use SPEARHEAD in a group, make sure the owner of the new asset is set to the group itself, not an individual user). Once this is done this animation will now appear in your Toolbox in both Inventory > My Animations and Creations > Animations.
+- Upload it as a new asset (If you want to use SPEARHEAD in a group, make sure the Creator of the new asset is set to the group itself, not an individual user). Once this is done this animation will now appear in your Toolbox in both Inventory > My Animations and Creations > Animations.
 - Navigate to the newly uploaded animation in the Toolbox, right click on it, and click "Copy Asset ID".
 - In the Explorer window, navigate to ReplicatedStorage > SPH_Assets > Animations. This folder houses all of SPEARHEAD's animations.
 - Find the animation you're reuploading, and replace its AnimationId property with the ID you copied earlier from the Toolbox.
