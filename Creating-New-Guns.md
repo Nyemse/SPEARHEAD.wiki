@@ -15,7 +15,7 @@ _WARNING: This tutorial assumes you've at least familiarized yourself with the b
 ### The Grip
 - Add a new part named "Grip" to the gun model, and preferably make it small and transparent. This part is typically placed close to the gun's trigger, but can be adjusted later if it doesn't look right in your character's hands. Make sure this part is facing the same direction as the gun.
 
-> A typical Grip placement on an M4 derivative rifle.
+> A typical Grip placement for M4 derivative rifles.
 
 ![GripPic1](https://github.com/Nyemse/SPEARHEAD/assets/90153886/5a0b29da-5685-43e4-86d0-23f92827f6d8)
 
