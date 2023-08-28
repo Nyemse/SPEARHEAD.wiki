@@ -1,1 +1,9 @@
-WIP
+## Mag/Bolt move weirdly in animations
+This happens due to a gun model being imported sideways, backwards, etc. Since the "Front" of the mesh isn't the front of the gun, it doesn't animate correctly. You can fix this by either reimporting the model with the correct orientation, or by using the following steps to create a "fake" mag/bolt part.
+- Add a new part to the gun, and position it near the part that's not being animated correctly
+- Make sure this new part is facing the same direction as the gun, you can use a Decal to check the "Front" face of the new part
+- Give this new part the same name as the mesh you need to fix
+- In the explorer window, drag the mesh into the new part so that the mesh's parent is now the new part
+- Using a Weld or WeldConstraint, attach the mesh and the new part together, and unanchor the mesh
+
+Now the mag/bolt should move correctly in animations. You can do this for any animated mesh that's having orientation issues.
