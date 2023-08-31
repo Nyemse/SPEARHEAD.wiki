@@ -7,3 +7,6 @@ This happens due to a gun model being imported sideways, backwards, etc. Since t
 - Using a Weld or WeldConstraint, attach the mesh and the new part together, and unanchor the mesh
 
 Now the mag/bolt should move correctly in animations. You can do this for any animated mesh that's having orientation issues.
+
+## Animations don't load, don't appear in first person, etc
+Unfortunately this seems to be a bug with Roblox, there's a couple of forum threads currently active discussing the issue. https://devforum.roblox.com/t/failed-to-load-animation-sanitized-id/2556354/16
