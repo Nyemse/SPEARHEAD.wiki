@@ -8,7 +8,7 @@
 SPEARHEAD is a mostly keyframe-dependent system. Since Roblox doesn't support shared animations, you must reupload any animations you'd like to use. Each version includes additional files that can be used to reupload SPEARHEAD's default animations.
 
 ### How to reupload the default animations.
-- Drag the "Animations" file into your game.
+- A couple of animation rigs are included with Spearhead, they must be in workspace if you wish to edit them.
 - Switch to the "AVATAR" tab in studio, and select "Animation Editor"
 - Click on the rig you'd like to reupload animations from.
 - In the top left of the animation editor, you'll see the name of the current animation and three dots to the right of it. Click on the three dots, hover over "Load", and pick the animation you'd like to upload.
