@@ -10,3 +10,6 @@ Now the mag/bolt should move correctly in animations. You can do this for any an
 
 ## Animations don't load, don't appear in first person, etc
 Unfortunately this seems to be a bug with Roblox, there's a couple of forum threads currently active discussing the issue. https://devforum.roblox.com/t/failed-to-load-animation-sanitized-id/2556354/16
+
+## Disabling camera movement effects
+If the camera is moving around too much you can disable the cameraMovement and cameraTilting settings in GameConfig. With these settings disabled, the camera will only move with recoil, and will otherwise remain steady when moving around.
