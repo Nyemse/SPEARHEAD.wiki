@@ -1,8 +1,4 @@
-A couple of animation rigs are included with Spearhead, these can be used for creating custom animations for the types of weapons featured.
-
-***
-
-# Animation requirements
+# Animation Requirements
 
 ### Equip animations
 Equip animations must have their first keyframe named "Equip". This is used to tell when the equip animation has started playing.
@@ -12,6 +8,11 @@ There must be a MagIn keyframe name, once this keyframe is reached the gun's amm
 
 ### Chamber and BoltClose animations
 One keyframe must be named SlideRelease, this will take a bullet from the magazine and chamber the gun. (This keyframe name can actually be used in any animation and it'll work the same, so you can get creative with it if you'd like
+
+***
+
+# Playing Sounds in Animations
+In order for a sound to play in an animation, there needs to be a Keyframe in the animation and a Sound in the gun's Grip with the same name. As long as those two things share the same name, the sound will play when that Keyframe is reached. In the Roblox animation editor, you can rename keyframes by right click on them in the timeline.
 
 ***
 
@@ -59,7 +60,3 @@ For any guns that will be using this animation, make sure all moving parts are l
 6. Now the rig is ready to be animated! Always double check that the Weapon Motor6D has blank C0 and C1 properties before creating an animation, as any offset in them will result in animation bugs.
 
 ![image](https://github.com/user-attachments/assets/6dcad7c2-21d5-4824-b4a9-9fa890d34ccc)
-
-
-
-
