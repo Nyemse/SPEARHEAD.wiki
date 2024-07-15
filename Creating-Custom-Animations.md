@@ -17,4 +17,14 @@ One keyframe must be named SlideRelease, this will take a bullet from the magazi
 
 # Creating custom animation rigs
 
-WIP
+First duplicate one of the existing rigs and delete the gun from it. It should look like this.
+
+![image](https://github.com/user-attachments/assets/75f4a1ca-f26f-4f61-943d-c7333edb3a8f)
+
+
+Next, you'll need to prepare a gun model. Make sure it at least has a Grip, and then any other parts you intend on animating.
+
+![image](https://github.com/user-attachments/assets/5a7f3baa-13be-4315-b105-a6e9ea908626)
+
+Weld any static parts to the Grip, and attach any parts to the Grip that need to be animated with a Motor6D.
+I would recommend using [Wunder_Wulfe's Constraint Editor](https://create.roblox.com/store/asset/804263305/Constraint-Editor) as it can speed up this process significantly.
