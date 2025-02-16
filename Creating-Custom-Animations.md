@@ -1,8 +1,5 @@
 # Animation Requirements
 
-### Equip animations
-Equip animations must have their first keyframe named "Equip". This is used to tell when the equip animation has started playing.
-
 ### Reload animations
 There must be a MagIn keyframe name, once this keyframe is reached the gun's ammo will be updated and the chamber animation will play if auto chamber is enabled.
 
