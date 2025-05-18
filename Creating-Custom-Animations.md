@@ -8,6 +8,8 @@ If the gun is loaded using a clip, there must be a ClipInsert keyframe.
 ### Chamber and BoltClose animations
 One keyframe must be named SlideRelease, this will take a bullet from the magazine and chamber the gun. (This keyframe name can actually be used in any animation and it'll work the same, so you can get creative with it if you'd like. For guns requiring bolt open animations you must include a BoltOpen keyframe. There is also an optional SlidePull keyframe that can be added, this will cause the gun to eject a shell when this keyframe is reached.
 
+The Mosin M1891 included with SPH uses nearly all of these keyframes, and is a great reference if you're trying to make a bolt action gun.
+
 ***
 
 # Playing Sounds in Animations
