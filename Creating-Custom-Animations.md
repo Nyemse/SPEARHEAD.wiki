@@ -1,7 +1,8 @@
 # Animation Requirements
 
 ### Reload animations
-There must be a MagIn keyframe name, once this keyframe is reached the gun's ammo will be updated and the chamber animation will play if auto chamber is enabled.
+If the gun is mag-fed, there must be a MagIn keyframe name. Once this keyframe is reached the gun's ammo will be updated and the chamber animation will play if auto chamber is enabled.
+If the gun uses a bullet or shell insert animation, there must be a BulletInsert or ShellInsert keyframe to signify when the round was added to the gun.
 
 ### Chamber and BoltClose animations
 One keyframe must be named SlideRelease, this will take a bullet from the magazine and chamber the gun. (This keyframe name can actually be used in any animation and it'll work the same, so you can get creative with it if you'd like
